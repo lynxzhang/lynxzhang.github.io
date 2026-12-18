@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lynxzhang.github.io/photomind-support/sitemap.xml

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiang Zhang · Developer of PhotoMind</title>
+  <meta name="description" content="Explore PhotoMind for iPhone and Mac by Xiang Zhang. Find the official website, hands-on examples and support in your language.">
+  <link rel="canonical" href="https://lynxzhang.github.io/">
+  <link rel="icon" href="/photomind-support/app-icon.png">
+  <style>
+    :root { color-scheme: light dark; --paper:#f7f9f5; --ink:#152d26; --accent:#09624c; --rule:#c9d7cf; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#101a17; --ink:#edf6f0; --accent:#8be5be; --rule:#40534a; }
+    }
+    * { box-sizing:border-box }
+    body { margin:0 auto; padding:0 6%; max-width:1260px; background:var(--paper); color:var(--ink); font:1.05rem/1.55 system-ui,sans-serif }
+    a { color:var(--accent); text-underline-offset:.24em }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px }
+    header,footer,nav { display:flex; gap:.65rem 1.6rem; align-items:center; flex-wrap:wrap }
+    header { justify-content:space-between; padding:1.4rem 0; border-bottom:1px solid var(--rule) }
+    main { display:grid; grid-template-columns:1.12fr 1fr; gap:6%; align-items:center; padding:clamp(3rem,8vw,7rem) 0 }
+    h1 { margin:.8rem 0; font-size:clamp(2.3rem,6.5vw,5rem); letter-spacing:-.055em; line-height:1.1 }
+    p { max-width:38ch; font-size:1.15rem; margin:1.3rem 0 2rem }
+    .visit { display:inline-block; background:var(--accent); color:var(--paper); padding:.8em 1.4em; font-weight:650; border-radius:2em; text-decoration:none }
+    .visit:hover { text-decoration:underline }
+    .examples { display:flex; align-items:start; gap:5%; padding-bottom:10% }
+    .examples img { width:47.5%; height:auto; border-radius:15% / 7%; box-shadow:0 14px 32px #001c1828 }
+    .examples img + img { transform:translateY(10%) }
+    footer { border-top:1px solid var(--rule); padding:1.6rem 0 2.4rem }
+    @media(max-width:790px) {
+      main { grid-template-columns:1fr; gap:2.8rem }
+      .examples { max-width:430px; margin:auto }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Xiang Zhang</strong>
+    <nav aria-label="PhotoMind resources">
+      <a href="/photomind-support/guides/">Guides</a>
+      <a href="/photomind-support/languages/">Support</a>
+    </nav>
+  </header>
+  <main>
+    <div>
+      <img src="/photomind-support/app-icon.png" width="70" height="70" alt="" style="border-radius:22%">
+      <h1>PhotoMind</h1>
+      <p>Search your iPhone library for a moment like “kids riding bikes” and compare similar shots side by side. On Mac, find duplicates in folders and on external drives.</p>
+      <a class="visit" href="/photomind-support/">Visit PhotoMind <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="examples">
+      <img src="/photomind-support/guides/find-family-photos-and-videos-on-iphone/search.webp" width="603" height="1311" alt="PhotoMind finds photos and a video for “kids riding bikes” on iPhone.">
+      <img src="/photomind-support/guides/find-family-photos-and-videos-on-iphone/scoped.webp" width="603" height="1311" alt="Similar shots of a rider grouped for review, with a suggested favorite.">
+    </div>
+  </main>
+  <footer>
+    <a href="/photomind-support/guides/find-family-photos-and-videos-on-iphone/">Follow the iPhone example</a>
+    <a href="/photomind-support/guides/find-duplicate-photos-external-drive-mac/">Check a Mac drive</a>
+    <a href="/photomind-support/press/">Press &amp; contact</a>
+  </footer>
+</body>
+</html>
